@@ -3,6 +3,7 @@
 Personal website live at [hishambhatti.com](https://hishambhatti.com).
 
 ## Updating & Deploying
+Based on this video: https://www.youtube.com/watch?v=hn1IkJk24ow
 
 ### Local Development
 1. Make your changes.
