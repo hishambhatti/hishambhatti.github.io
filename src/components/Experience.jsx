@@ -52,7 +52,7 @@ export default function Experience({darkMode}) {
           <div className="">
             <TimelineItem
               title="Software Engineer Intern"
-              date="Sept. 2026 - Present"
+              date="Sept. 2026 - Dec. 2026"
               subtitle="Tesla"
               location="Palo Alto, CA"
               darkMode={darkMode}

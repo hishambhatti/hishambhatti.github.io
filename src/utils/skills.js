@@ -48,6 +48,9 @@ export const skills = [
       { name: "Postgres", badgeUrl: "https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" },
       { name: "Linux", badgeUrl: "https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" },
       { name: "Cursor", badgeUrl: "https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" },
+      { name: "Grok", badgeUrl: "https://img.shields.io/badge/Grok-%23000000.svg?style=for-the-badge&logo=x&logoColor=white" },
+      { name: "Claude", badgeUrl: "https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white" }
+
     ],
   },
   {
@@ -58,6 +61,8 @@ export const skills = [
       { name: "Mathematica", badgeUrl: "https://img.shields.io/badge/-Wolfram Mathematica-DD1100?style=for-the-badge&logo=wolframmathematica&logoColor=white" },
       { name: "Julia", badgeUrl: "https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white" },
       { name: "LaTeX", badgeUrl: "https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" },
+      { name: "3DEXPERIENCE", badgeUrl: "https://img.shields.io/badge/3DEXPERIENCE-%23005386.svg?style=for-the-badge&logo=dassaultsystemes&logoColor=white" },
+      { name: "CATIA V5", badgeUrl: "https://img.shields.io/badge/CATIA%20V5-%230C2D7D.svg?style=for-the-badge&logo=dassaultsystemes&logoColor=white" },
     ],
   },
 ];
