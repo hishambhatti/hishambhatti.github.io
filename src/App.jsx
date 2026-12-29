@@ -54,7 +54,7 @@ function App() {
               <h1 className="text-3xl">Hisham Bhatti</h1>
               <p className={`text-md ${darkMode ? 'text-gray-300' : 'text-gray-700'} font-light mb-4`}>
                 <Typewriter
-                  words={["AI Ubicomp Researcher", "MS Student @ UW", "Versatile Software Developer"]}
+                  words={["AI Ubicomp Researcher", "MS Student @ UW", "Software Developer"]}
                 />
               </p>
 
